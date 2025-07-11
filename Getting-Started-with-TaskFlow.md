@@ -31,6 +31,47 @@ This guide walks you through signing up, creating your first project, and managi
 3. Choose a color label (optional)
 4. Click **Create**
 
-_You will now enter your project's workspace_
+ 🔑 _You will now enter your project's workspace_
 
-_To work on your project_
+## ✅ Adding Tasks
+
+1. Click **+ Add Task** within your project
+2. Type your task (e.g., `Write landing page copy`)
+3. Press **Enter** to save
+
+You can:
+-Click a task to edit details
+-Add due dates or assign users
+-Drag to reorder
+-mark tasks as complete using the checkbox
+
+---
+
+## 👥 Inviting Teammates
+
+1. Open your project
+2. Click the **Invite** button in the top right
+3. Enter the teammate's email
+4. Click **Send Invite**
+
+_Your teammate will receive an email to join the project_
+
+## 🛠️ Troubleshooting
+
+| Problem | Solution |
+|-------- | -------- |
+|Didn't receive verification email| Check spam folder or click "Resend Email"|
+|Can't add tasks| Make sure you're inside a project|
+|Invite not working| Double-ck email address and access rights|
+|Can't invite teammate| Copy the invite link and send to your team|
+
+---
+
+## ♿ Need Help?
+
+Contact **_supertask@taskflow.com_** or visit our [_Help Center_](https://help.taskflow.com)
+---
+
+
+
+
