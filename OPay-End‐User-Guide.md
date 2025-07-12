@@ -2,7 +2,11 @@
 
 ![OPay Logo](https://github.com/Charity-23/Wiki-for-TW/blob/main/OPay_logo_1.webp)
 
-OPay is a mobile financial app that allows you to:
+
+***
+
+
+**OPay** is a **mobile financial app** that allows you to:
 
 * Send and receive money instantly
 * Pay bills (electricity, cable, etc.)
@@ -13,6 +17,8 @@ OPay is a mobile financial app that allows you to:
 * Make merchant and QR payments
 
 > 🔈 **_Available in Nigeria on Android and iOS._**
+
+***
 
 # 🧾 Getting Started
 
@@ -31,6 +37,7 @@ OPay is a mobile financial app that allows you to:
 
 > 🏃 _**You're now ready to use OPay**_
 
+![OPay Dashboard](https://github.com/Charity-23/Wiki-for-TW/blob/main/Opay-app-dashboard.jpg)
 
 
 
