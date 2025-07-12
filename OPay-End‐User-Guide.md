@@ -27,7 +27,7 @@
 * Search for **"OPay"**
 * Tap **Install**
 
-# 📝 **Sign Up**
+📝 **Sign Up**
 
 * Open the App
 * Enter your **mobile number**
@@ -39,6 +39,17 @@
 
 ![OPay Dashboard](https://github.com/Charity-23/Wiki-for-TW/blob/main/Opay-app-dashboard.jpg)
 
+
+# ✅  Using the Dashboard
+
+The dashboard is your central hub for managing everyday tasks quickly and easily. Here’s how to get started:
+
+* **Send Money to an OPay Account:** Tap the **OPay** button.
+* **Transfer to Other Banks:** Tap the **Other Bank** button.
+* **Withdraw from Your OPay Account:** Tap the **Withdrawal** button.
+* **Buy Airtime:** Tap the **Airtime** button.
+
+For any task, just tap the relevant button and follow the prompts to enter the required details. It’s that simple.
 
 
 
