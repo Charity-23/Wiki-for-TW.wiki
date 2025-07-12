@@ -1,4 +1,7 @@
 # 📝  About OPay
+
+![OPay Logo](https://github.com/Charity-23/Wiki-for-TW/blob/main/OPay_logo_1.webp)
+
 OPay is a mobile financial app that allows you to:
 
 * Send and receive money instantly
