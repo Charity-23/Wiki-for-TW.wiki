@@ -1,4 +1,4 @@
-# Introduction
+# 📝  What is **TaskFlow**?
 
 Welcome to **TaskFlow** - a simple task management app that helps you organize your work, track progress, and collaborate with your team.
 
