@@ -1,3 +1,4 @@
+
 # What is CapCut?
 
 **CapCut** is a high quality, AI-powered video editing tool with a wide range of features designed to give your videos and photos a polished, aesthetic look. It is accessible via web browser, Android, iOS, Windows, and Mac devices.
@@ -19,6 +20,8 @@ Visit the [CapCut website](https://www.capcut.com/resource/about-capcut-terms-of
 ## Getting Started
 * launch **CapCut** after installation.
 * On mobile, tap **All Tools** on the home screen to view the available features.
+![CapCut Home screen](https://github.com/Charity-23/Wiki-for-TW/blob/main/CapCut%20Homescreen.png)
+
 ***
 ## CapCut Tools Overview
 
