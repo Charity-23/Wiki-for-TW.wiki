@@ -57,16 +57,6 @@ Visit the [CapCut website](https://www.capcut.com/resource/about-capcut-terms-of
 4. Use the available tools to edit
 5. Tap **Export** to save or share
 ***
-## Generating a Poster
-1. Tap **AI Poster**
-2. Choose either **Smart Script** or **Advanced Script**
-3. Select a poster template
-4. Enter your product description
-5. Tap the **Photo+** to add an image from your gallery
-6. Adjust the size and layout
-7. Tap **Generate**
-8. Tap **Export** to download your poster
-
 ## Creating Videos Using Templates
 
 1. Tap **Templates** on the home screen
@@ -77,6 +67,17 @@ Visit the [CapCut website](https://www.capcut.com/resource/about-capcut-terms-of
 6. Add or extract audio
 7. Tap **Export** to save or share
 
+## Generating a Poster
+1. Tap **AI Poster**
+2. Choose either **Smart Script** or **Advanced Script**
+3. Select a poster template
+4. Enter your product description
+5. Tap the **Photo+** icon to add an image from your gallery
+6. Adjust the size and layout
+7. Tap **Generate**
+8. Tap **Export** to download your poster
+
+
 ## Troubleshooting Guide
 |**Issue**| **Possible Solution**|
 |---------|----------------------|
@@ -84,6 +85,7 @@ Visit the [CapCut website](https://www.capcut.com/resource/about-capcut-terms-of
 ||- Join **Standard Plan** for standard features|
 ||- Or remove premium content to export|
 |2. Can't upload video/image|  Discard the current edit and try reopening the tool|
+
 
 
 
