@@ -1,4 +1,4 @@
-
+![CapCut Logo](https://github.com/Charity-23/Wiki-for-TW/blob/main/New%20Work/CapCut%20Logo%202.png)
 # What is CapCut?
 
 **CapCut** is a high quality, AI-powered video editing tool with a wide range of features designed to give your videos and photos a polished, aesthetic look. It is accessible via web browser, Android, iOS, Windows, and Mac devices.
