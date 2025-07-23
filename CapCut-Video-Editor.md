@@ -23,16 +23,21 @@ Visit the [CapCut website](https://www.capcut.com/resource/about-capcut-terms-of
 ## CapCut Tools Overview
 
 | **Category** | **Tool** | **Function** |
+| ------------- | ----------| ------------|
 | **Quick Actions** | Retouch| Adjust body size and enhance skin tone |
-|Auto Captions| Automatically generates captions, adds background music and filters|
-||
-||
-||
-||
-||
-||
-||
-||
-||
-||
+| | Auto Captions | Automatically generates captions, adds background music and filters||
+||Teleprompter |Displays editable script text on screen while recording|
+||Camera| Capture new photos/videos or upload files|
+||Auto Enhance| Improve image quality with one tap|
+||Record| Add voiceover, reduce noise and enhance audio clarity|
+||Collage| Combine multiple photos/videos in one frame|
+||Frame Capture| take a snapshot from a video or image|
+|**AI Tools**| AutoCut| Auto-generates a new video with effects, music, and transitions|
+|**Photo Editing**| Photo Editor| Adjust, crop, and enhance photo quality|
+||Remove background| Instantly remove image backgrounds|
+||AI Expand| Expand or crop image edges intelligently|
+||Text to Image| Generate an image from a text prompt|
+|**Marketing Tools**| Product photos| Enhance product image clarity and color|
+||AI poster| Create marketing posters with auto-generated brand description|
+
 
