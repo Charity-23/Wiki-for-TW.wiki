@@ -39,5 +39,55 @@ Visit the [CapCut website](https://www.capcut.com/resource/about-capcut-terms-of
 ||Text to Image| Generate an image from a text prompt|
 |**Marketing Tools**| Product photos| Enhance product image clarity and color|
 ||AI poster| Create marketing posters with auto-generated brand description|
+***
+## Sign In to CapCut (Optional)
+
+1. Tap **Me** on the bottom-left corner of the home screen.
+2. Tap **Tap to Sign In.**
+3. Choose a method:
+> * Log in with TikTok
+> * Sign in with Google
+> * Sign in with Facebook
+> * Email
+***
+## Editing a Photo or Video from Scratch
+1. Tap **New Project**
+2. Select a photo or video from your device or CapCut storage
+3. Tap **Add** to upload
+4. Use the available tools to edit
+5. Tap **Export** to save or share
+***
+## Generating a Poster
+1. Tap **AI Poster**
+2. Choose either **Smart Script** or **Advanced Script**
+3. Select a poster template
+4. Enter your product description
+5. Tap the **Photo+** to add an image from your gallery
+6. Adjust the size and layout
+7. Tap **Generate**
+8. Tap **Export** to download your poster
+
+## Creating Videos Using Templates
+
+1. Tap **Templates** on the home screen
+2. Browser and select a template
+3. Tap **Use Template**
+4. Choose videos/photos from your device to fill the placeholders
+5. Tap **Next**
+6. Add or extract audio
+7. Tap **Export** to save or share
+
+## Troubleshooting Guide
+|**Issue**| **Possible Solution**|
+|---------|----------------------|
+|1. Can't export video/image| -Join **CapCut Pro** to access premium tools|
+||- Join **Standard Plan** for standard features|
+||- Or remove premium content to export|
+|2. Can't upload video/image|  Discard the current edit and try reopening the tool|
+
+
+
+
+
 
 
