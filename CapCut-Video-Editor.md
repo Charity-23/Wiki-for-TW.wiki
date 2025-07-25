@@ -117,16 +117,26 @@ CapCut is considered an all-in-one video and photo editor, offering intuitive, u
 ## ❓ Frequently Asked Questions (FAQs)
 
 **1. Is CapCut free to use?**
+
 Yes, CapCut is free for most features. However, some advanced tools and templates require a Pro subscription.
 
 **2. Does CapCut add a watermark?**
-CapCut does not add a watermark by default, but some templates may include branding if you don’t use a Pro plan.
+
+CapCut does not add a watermark by default, but some templates may include branding if you don’t use a Pro p
+plan.
+
 **3. Can I use CapCut offline?**
+
 Yes, basic editing tools work offline. However, features like cloud storage, AI tools, and online templates require an internet connection.
+
 **4. Can I use CapCut on a PC or Mac?**
+
 Yes, you can download the desktop version from[ capcut.com](https://www.capcut.com/).
+
 **5. Where are my projects saved?**
+
 Projects are saved locally on your device by default. If you’re signed in, you can also sync them to the cloud.
+
 **6. Can I collaborate with others?**
 
 CapCut doesn’t currently support real-time collaboration, but you can share project files manually.
