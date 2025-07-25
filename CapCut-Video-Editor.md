@@ -78,6 +78,9 @@ CapCut is considered an all-in-one video and photo editor, offering intuitive, u
 6. Add or extract audio
 7. Tap **Export** to save or share
 
+<img src="https://github.com/Charity-23/Wiki-for-TW/blob/main/New%20Work/CapCut%20Templates.jpg" alt="Template" width=250 height=500>
+
+
 ## 🖼️  Generating a Poster
 1. Tap **AI Poster**
 2. Choose either **Smart Script** or **Advanced Script**
