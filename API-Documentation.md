@@ -1,4 +1,4 @@
-# OpenWeather API: One Call API 3.0
+# OpenWeatherMap: One Call API 3.0
 ---
 ## Overview
 
@@ -16,7 +16,8 @@ One call API 3.0 is an in-depth compilations of weather data services from OpenW
     Generate API keys from your OpenWeather Dashboard
     APPID = API Key
 ## Authorization
-```http   The API keys are as query parameter for each call.
+The API keys are passed as query parameter for each call.
+```http   
     https://openweathermap.org/api/one-call-3.0/onecall?appid={API Keys}
 ``` 
 
@@ -38,15 +39,19 @@ One call API 3.0 is an in-depth compilations of weather data services from OpenW
 * AI Weather Assistant
 `https://openweathermap.org/api/one-call-3#ai_weather_assistant`
 ---
-### Current Weather Data
+### GET current weather data
+
 **Example Request**
 
-    Http
+Getting current data by `lat` and `lon`
 
-    https://api.openweathermap.org/data/3.0/onecall?lat=33.44&lon=-94.04&appid={API key}
-    
+```http
+https://api.openweathermap.org/data/3.0/onecall?lat=33.44&lon=-94.04&appid={API key}
+```   
 
-**Example Response**
+**Example Response** `200 OK`
+
+`JSON`
 ~~~JSON               
 {
    "lat":33.44,
@@ -79,10 +84,50 @@ One call API 3.0 is an in-depth compilations of weather data services from OpenW
    },
 ~~~           
 ---
+### GET weather for timestamp
+
+**Example Request**
+```http
+https://api.openweathermap.org/data/3.0/onecall/timemachine?lat=39.099724&lon=-94.578331&dt=1643803200&appid={API key}
+```
+Example Respone `200 OK`
+
+`JSON`
+```JSON                
+  {
+  "lat": 52.2297,
+  "lon": 21.0122,
+  "timezone": "Europe/Warsaw",
+  "timezone_offset": 3600,
+  "data": [
+    {
+      "dt": 1645888976,
+      "sunrise": 1645853361,
+      "sunset": 1645891727,
+      "temp": 279.13,
+      "feels_like": 276.44,
+      "pressure": 1029,
+      "humidity": 64,
+      "dew_point": 272.88,
+      "uvi": 0.06,
+      "clouds": 0,
+      "visibility": 10000,
+      "wind_speed": 3.6,
+      "wind_deg": 340,
+      "weather": [
+        {
+          "id": 800,
+          "main": "Clear",
+          "description": "clear sky",
+          "icon": "01d"
+        }
+      ]
+    }
+  ]
+}
+```                
 
 
-### 1. GET
-**`> parameters`**
 
-
+Rate limits and Pricing
 
