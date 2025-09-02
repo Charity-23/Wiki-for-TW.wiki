@@ -1,15 +1,17 @@
 # OpenWeather API: One Call API 3.0
 ---
 # Overview
-**One Call API 3.0** is an in-depth compilation of weather data service from OpenWeatherMap that returns collective data at one call.
----
+
+One call API 3.0 is an in-depth compilations of weather data services from OpenWeatherMap that returns collective data at one call.
+
+
 # Base URL
 https://openweathermap.org/api/one-call-3
----
+
 # Authentication
 Each call requires an API key to access the server. You can generate API keys from your OpenWeather Dashboard
 APPID = API Key
----
+
 # Endpoints
 To make a call, the query parameter is along with the URL and the API key 
 
@@ -29,9 +31,14 @@ To make a call, the query parameter is along with the URL and the API key
 * AI Weather Assistant
 `https://openweathermap.org/api/one-call-3#ai_weather_assistant`
 ---
+### Current Weather Data
 **Example Request**
 
+     https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid=[{API key}](https://home.openweathermap.org/api_keys)
+
 **Example Response**
+```JSON ```
+
 
 ---
 # Method
