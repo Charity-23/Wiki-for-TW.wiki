@@ -127,12 +127,13 @@ Example Respone `200 OK`
 }
 ```                
 
-Rate limits and Pricing
-|-|-|-|-|-|
-|-|||||
-||||||
-||||||
-||||||
-||||||
-||||||
+## Rate limits and Pricing
+The One Call API 3.0 is a pay-as-you-call service.
+|**Category**|**Service**|**Limit**|**Price**|
+|------------|----------|---------|---------|
+|Free for Everyone|||||
+|Start-Up|||||
+|Developer|||||
+|Professional|||||
+|Expert|||||
 
