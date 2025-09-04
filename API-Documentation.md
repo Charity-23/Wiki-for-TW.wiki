@@ -12,11 +12,11 @@ One call API 3.0 is an in-depth compilations of weather data services from OpenW
 ```
 
 ## Authentication
+The API Key is sent to your confirmation after sign-up. You can always generate API key in your account.
 
-    Generate API keys from your OpenWeather Dashboard
     APPID = API Key
 ## Authorization
-The API keys are passed as query parameter for each call.
+Each call requires an API key passed along as query parameter.
 ```http   
     https://openweathermap.org/api/one-call-3.0/onecall?appid={API Keys}
 ``` 
