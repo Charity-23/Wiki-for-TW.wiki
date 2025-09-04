@@ -129,11 +129,11 @@ Example Respone `200 OK`
 
 ## Rate limits and Pricing
 The One Call API 3.0 is a pay-as-you-call service.
-|**Category**|**Service**|**Limit**|**Price**|
+|**Plan**|**Service**|**Calls/Month**|**Price(GBP/MONTH)**|
 |------------|----------|---------|---------|
-|Free for Everyone|||||
-|Start-Up|||||
-|Developer|||||
-|Professional|||||
-|Expert|||||
+|Freemium| ######## |1000| Free|
+|Start-Up|######## | 10,000,000 | 30GBP |
+|Developer|#######  |100,000,000|140GBP|
+|Professional| ###### |1,000,0000,000 |370GBP |
+|Expert|####### | 3,000,000,000 | 1200GBP|
 
