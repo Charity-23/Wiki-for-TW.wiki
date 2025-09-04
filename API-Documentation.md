@@ -2,44 +2,72 @@
 ---
 ## Overview
 
-One call API 3.0 is an in-depth compilations of weather data services from OpenWeatherMap that returns collective data at one call.
+The **One call API 3.0** is an in-depth weather data resource from OpenWeatherMap that returns collective data in a single request.
 
 
 ## Base URL
+
+ `yaml`
 ```yaml
-   
-    https://openweathermap.org/api/one-call-3
+
+    https://openweathermap.org/api/one-call-3.0/
 ```
 
 ## Authentication
-The API Key is sent to your confirmation after sign-up. You can always generate API key in your account.
+All request require an **API key** (appid) obtained after signup on [OpenWeather](https://www.openweather.org/).
 
-    APPID = API Key
-## Authorization
-Each call requires an API key passed along as query parameter.
-```http   
-    https://openweathermap.org/api/one-call-3.0/onecall?appid={API Keys}
-``` 
+Pass the key as **query parameter**
+```http    
+?appid=Your_API_key
+```
+**Example**
+```http
+https://api.openweathermap.org/data/3.0/onecall?lat=33.44&lon=-94.04&appid=YOUR_API_KEY
+```
+---
 
 # Endpoints
-   ### **Resources**
-   There are five endpoints in the One Call 3.0 API weather data
-* Current weather and forecasts
-`https://openweathermap.org/api/one-call-3#current`
+ 
+There are **five main endpoints** in One Call API 3.0 weather data.
 
-* Weather Data for any timestamp
-`https://openweathermap.org/api/one-call-3#history`
+* **Current Weather and Forecasts**
+```
+GET /onecall
+```
+* **Weather Data for Any Timestamp (Historical)**
+```
+GET /onecall/timemachine
+```
 
-* Daily Aggregation
-``https://openweathermap.org/api/one-call-3#history_daily_aggregation``
+* **Daily Aggregation**
+```
+GET /onecall/daily_summary
+``` 
 
-* Weather Overview
-`https://openweathermap.org/api/one-call-3#weather_overview`
+* **Weather Overview**
+GET /onecall/overview
+```
 
-* AI Weather Assistant
-`https://openweathermap.org/api/one-call-3#ai_weather_assistant`
+* **AI Weather Assistant**
+```
+GET /onecall/weather/assistant
+```
 ---
-### GET current weather data
+
+##Parameters
+
+|**Parameters**|**Type**|**Required**|**Description **|
+|--------------|--------|------------|----------------|
+|`lat`|Float| Yes| Latitude of the location (e.g., `33.44`).|
+|`lon`|Float| Yes| Longitude of the location (e.g., `-94.04`).|
+|`dt`|Float| Yes for timemachine| UNIX timestamp (in seconds) to request historical data.|
+|`appid`|String| Yes| Your API key (Application Identifier).|
+|`units` |String| No| Units of measurement. Options: `standard` (Kelvin), `metric` (°C), `imperial` (°F). Default: `standard`. |
+|`lang`|String| No| Language for weather condition descriptions. Default: `en`. |
+|`exclude`| String| No| Exclude parts of the weather data to reduce response size. Options: `current`, `minutely`, `hourly`, `daily`, `alerts`.|
+
+### GET Current Weather and Forecast
+Retrieve current, hourly, and daily forecast data by latitude and longitude.
 
 **Example Request**
 
