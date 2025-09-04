@@ -45,18 +45,20 @@ GET /onecall/daily_summary
 ``` 
 
 * **Weather Overview**
+```
 GET /onecall/overview
 ```
 
 * **AI Weather Assistant**
+
 ```
 GET /onecall/weather/assistant
 ```
 ---
 
-##Parameters
+## Parameters
 
-|**Parameters**|**Type**|**Required**|**Description **|
+|**Parameters**|**Type**|**Required**|**Description**|
 |--------------|--------|------------|----------------|
 |`lat`|Float| Yes| Latitude of the location (e.g., `33.44`).|
 |`lon`|Float| Yes| Longitude of the location (e.g., `-94.04`).|
@@ -70,8 +72,6 @@ GET /onecall/weather/assistant
 Retrieve current, hourly, and daily forecast data by latitude and longitude.
 
 **Example Request**
-
-Getting current data by `lat` and `lon`
 
 ```http
 https://api.openweathermap.org/data/3.0/onecall?lat=33.44&lon=-94.04&appid={API key}
@@ -109,16 +109,19 @@ https://api.openweathermap.org/data/3.0/onecall?lat=33.44&lon=-94.04&appid={API 
             "icon":"04d"
          }
       ]
-   },
+   }
+}
 ~~~           
----
-### GET weather for timestamp
+
+### GET Historical Weather (Timestamp)
+
+Retrieve weather data for a specific past time by latitude, longitude, and UNIX timestamp (`dt`).
 
 **Example Request**
 ```http
-https://api.openweathermap.org/data/3.0/onecall/timemachine?lat=39.099724&lon=-94.578331&dt=1643803200&appid={API key}
+GET https://api.openweathermap.org/data/3.0/onecall/timemachine?lat=39.099724&lon=-94.578331&dt=1643803200&units=imperial&appid=YOUR_API_KEY
 ```
-Example Respone `200 OK`
+**Example Response** `200 OK`
 
 `JSON`
 ```JSON                
@@ -155,13 +158,20 @@ Example Respone `200 OK`
 }
 ```                
 
-## Rate limits and Pricing
-The One Call API 3.0 is a pay-as-you-call service.
-|**Plan**|**Service**|**Calls/Month**|**Price(GBP/MONTH)**|
-|------------|----------|---------|---------|
-|Freemium| ######## |1000| Free|
-|Start-Up|######## | 10,000,000 | 30GBP |
-|Developer|#######  |100,000,000|140GBP|
-|Professional| ###### |1,000,0000,000 |370GBP |
-|Expert|####### | 3,000,000,000 | 1200GBP|
+## Rate Limits and Pricing
 
+The **One Call API 3.0** is billed on a **pay-as-you-call** basis or by monthly subscription.
+
+| **Plan**        | **Calls / Day**           | **Calls / Month**    | **Price (GBP/Month)** |
+|------------------|---------------------------|-----------------------|------------------------|
+| Freemium         | 1,000 (per day)           | ~30,000               | Free                  |
+| Start-Up         | -                         | 10,000,000            | £30                   |
+| Developer        | -                         | 100,000,000           | £140                  |
+| Professional     | -                         | 1,000,000,000         | £370                  |
+| Expert           | -                         | 3,000,000,000         | £1,200                |
+
+> **Note:**  
+> - First **1,000 calls/day are free**.  
+> - After that, additional calls cost **£0.0012 each** under the pay-as-you-go model.  
+> - Subscription plans increase per-minute and monthly limits.  
+---
