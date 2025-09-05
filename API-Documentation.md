@@ -31,27 +31,27 @@ https://api.openweathermap.org/data/3.0/onecall?lat=33.44&lon=-94.04&appid=YOUR_
 There are **five main endpoints** in One Call API 3.0 weather data.
 
 * **Current Weather and Forecasts**
-```
+```http
 GET /onecall
 ```
 * **Weather Data for Any Timestamp (Historical)**
-```
+```http
 GET /onecall/timemachine
 ```
 
 * **Daily Aggregation**
-```
+```http
 GET /onecall/daily_summary
 ``` 
 
 * **Weather Overview**
-```
+```http
 GET /onecall/overview
 ```
 
 * **AI Weather Assistant**
 
-```
+```http
 GET /onecall/weather/assistant
 ```
 ---
@@ -173,5 +173,20 @@ The **One Call API 3.0** is billed on a **pay-as-you-call** basis or by monthly 
 > **Note:**  
 > - First **1,000 calls/day are free**.  
 > - After that, additional calls cost **£0.0012 each** under the pay-as-you-go model.  
-> - Subscription plans increase per-minute and monthly limits.  
+> - Subscription plans increase per-minute and monthly limits.
+
+## Error Response
+
+|**Error**|**Description**|
+|---------|------------------------------|
+|`401`| Issue with the API key: No API key, API key not activated, Wrong API key, API key for free calls only|
+|`404`| As a result of incorrect request format or wrong city |
+|`429`| Exceeding the request limit of your subscription |
+|`500`| Contact the support team by email |
+|`502`| Contact support |
+|`503`| Contact support |
+|`400000`|Making request for certain period of data not covered by your subscription plan|
+
+
+
 ---
